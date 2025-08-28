@@ -1,0 +1,19 @@
+# ROOT compilation artifacts
+*.so
+*.d
+*.pcm
+*_ACLiC_*
+
+# Generated data files
+*.root
+*.pdf
+*.csv
+
+# System files
+.DS_Store
+*.swp
+*.tmp
+
+# Backup files
+*~
+*.bak
